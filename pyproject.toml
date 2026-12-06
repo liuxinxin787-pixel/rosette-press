@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rosette-press"
+version = "1.0.0"
+description = "An offline Python studio for drawing geometric rosettes and exporting them as SVG."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Rosette Press contributors"}]
+dependencies = []
+
+[project.scripts]
+rosette-press = "rosette_press.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/liuxinxin787-pixel/rosette-press"
+
+[tool.setuptools]
+packages = ["rosette_press"]
+
+[tool.setuptools.package-data]
+rosette_press = ["static/*"]
